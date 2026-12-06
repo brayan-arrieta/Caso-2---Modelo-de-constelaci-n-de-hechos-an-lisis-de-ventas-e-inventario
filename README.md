@@ -1,4 +1,4 @@
-# Caso 2 --- Modelo de constelación de hechos: análisis de ventas e inventario
+# Caso 2: Modelo de constelación de hechos: análisis de ventas e inventario
 
 **Universidad de Costa Rica**\
 **Facultad de Ciencias Agroalimentarias**\
